@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Hide Clerk development mode badge */
+[data-clerk-component="impersonation-fab"] {
+  display: none !important;
+}
+
+.cl-internal-b3fm6y {
+  display: none !important;
+}
+
+/* Hide "Already have an account?" link */
+.cl-footerAction {
+  display: none !important;
+}
+
+/* Hide the entire footer actions section */
+.cl-footerActions {
+  display: none !important;
+}
+
+/* Hide the card footer */
+.cl-cardBox > .cl-footer {
+  display: none !important;
+}
